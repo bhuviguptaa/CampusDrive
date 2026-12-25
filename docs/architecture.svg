@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f9ff"/><stop offset="1" stop-color="#eef1ff"/></linearGradient>
+  <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#059669"/><stop offset="1" stop-color="#10b981"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1e293b" flood-opacity=".12"/></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  <style>
+    .title{font-family:Manrope,Arial,sans-serif;font-weight:800;fill:#172033}
+    .sub{font-family:Arial,sans-serif;font-size:15px;fill:#64748b}
+    .boxTitle{font-family:Manrope,Arial,sans-serif;font-weight:700;font-size:20px;fill:#172033}
+    .boxText{font-family:Arial,sans-serif;font-size:14px;fill:#64748b}
+    .whiteTitle{font-family:Manrope,Arial,sans-serif;font-weight:700;font-size:20px;fill:#fff}
+    .whiteText{font-family:Arial,sans-serif;font-size:14px;fill:#e0e7ff}
+    .label{font-family:Arial,sans-serif;font-size:13px;fill:#475569;font-weight:600}
+  </style>
+</defs>
+<rect width="1200" height="720" fill="url(#bg)"/>
+<circle cx="1080" cy="90" r="180" fill="#c7d2fe" opacity=".35"/>
+<circle cx="90" cy="650" r="150" fill="#a7f3d0" opacity=".25"/>
+<text x="60" y="66" class="title" font-size="30">CampusDrive Cloud Architecture</text>
+<text x="60" y="94" class="sub">React SPA · Express API · Supabase PostgreSQL + private object storage</text>
+
+<!-- Browser -->
+<rect x="60" y="155" width="285" height="175" rx="20" fill="#fff" stroke="#e2e8f0" filter="url(#shadow)"/>
+<rect x="60" y="155" width="285" height="8" rx="4" fill="url(#indigo)"/>
+<text x="88" y="205" class="boxTitle">Browser</text>
+<text x="88" y="237" class="boxText">React + Vite dashboard</text>
+<text x="88" y="261" class="boxText">JWT in Authorization header</text>
+<text x="88" y="285" class="boxText">PDF / image previews</text>
+<text x="88" y="309" class="boxText">Storage chart and activity feed</text>
+<rect x="88" y="325" width="106" height="0" fill="none"/>
+
+<!-- Vercel label -->
+<rect x="60" y="350" width="285" height="42" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="80" y="377" class="label">Deployed on Vercel (frontend)</text>
+
+<!-- API -->
+<rect x="455" y="140" width="300" height="220" rx="20" fill="url(#indigo)" filter="url(#shadow)"/>
+<text x="485" y="190" class="whiteTitle">Express API</text>
+<text x="485" y="222" class="whiteText">JWT authentication</text>
+<text x="485" y="246" class="whiteText">Tenant membership guard</text>
+<text x="485" y="270" class="whiteText">Memory-only uploads</text>
+<text x="485" y="294" class="whiteText">SHA-256 deduplication</text>
+<text x="485" y="318" class="whiteText">Share-token expiry checks</text>
+<text x="485" y="342" class="whiteText">Activity logging</text>
+
+<!-- Render label -->
+<rect x="455" y="375" width="300" height="42" rx="10" fill="#e0e7ff" stroke="#a5b4fc"/>
+<text x="475" y="402" class="label">Deployed on Render (backend)</text>
+
+<!-- Supabase DB -->
+<rect x="875" y="130" width="265" height="145" rx="20" fill="url(#green)" filter="url(#shadow)"/>
+<text x="902" y="177" class="whiteTitle">Supabase PostgreSQL</text>
+<text x="902" y="207" class="whiteText">users · tenants · members</text>
+<text x="902" y="231" class="whiteText">files · versions · shares</text>
+<text x="902" y="255" class="whiteText">RLS + atomic RPC functions</text>
+
+<!-- Supabase storage -->
+<rect x="875" y="305" width="265" height="145" rx="20" fill="url(#blue)" filter="url(#shadow)"/>
+<text x="902" y="352" class="whiteTitle">Supabase Storage</text>
+<text x="902" y="382" class="whiteText">Private “files” bucket</text>
+<text x="902" y="406" class="whiteText">Actual PDF / PNG / JPG / DOCX</text>
+<text x="902" y="430" class="whiteText">Never public · API-streamed</text>
+
+<!-- DB functions -->
+<rect x="455" y="495" width="300" height="135" rx="20" fill="#fff" stroke="#dbe3ef" filter="url(#shadow)"/>
+<text x="483" y="536" class="boxTitle">Atomic quota engine</text>
+<text x="483" y="565" class="boxText">Row locks on tenant quota</text>
+<text x="483" y="589" class="boxText">Advisory locks on file hash</text>
+<text x="483" y="613" class="boxText">Reference-counted objects</text>
+
+<!-- arrows -->
+<path d="M345 240 H445" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<text x="357" y="229" class="label">HTTPS + JWT</text>
+<path d="M755 205 H865" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<text x="765" y="194" class="label">metadata</text>
+<path d="M755 305 H865" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<text x="774" y="294" class="label">file bytes</text>
+<path d="M605 360 V485" stroke="#64748b" stroke-width="2.2" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="618" y="445" class="label">RPC</text>
+
+<!-- isolation note -->
+<rect x="60" y="500" width="300" height="145" rx="18" fill="#fff" stroke="#e2e8f0" filter="url(#shadow)"/>
+<text x="84" y="538" class="boxTitle">Tenant isolation</text>
+<text x="84" y="567" class="boxText">Every route verifies</text>
+<text x="84" y="590" class="boxText">(user_id, tenant_id) membership.</text>
+<text x="84" y="613" class="boxText">Every query is tenant-scoped.</text>
+
+<text x="60" y="691" class="sub">CampusDrive Cloud Hackathon 2026 · Problem 3</text>
+</svg>
