@@ -46,6 +46,9 @@ app.get('/health', (req, res) => {
   res.json({
     status: 'ok',
     service: 'campusdrive-api',
+    roll_no: '2500321530054',
+    problem: 'Problem 3 - CampusDrive',
+    commit: 'CampusDrive',
     timestamp: new Date().toISOString(),
     environment: env.nodeEnv,
   });
