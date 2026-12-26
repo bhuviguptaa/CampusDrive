@@ -2,6 +2,14 @@
 
 CampusDrive is a complete multi-tenant file storage dashboard built for the CampusDrive Cloud Hackathon 2026 Problem 3. It uses React + Vite on the frontend, Express on the backend, Supabase PostgreSQL for metadata, Supabase Storage for files, and JWT authentication.
 
+##  Live Deployment
+
+- **Frontend:** https://campusdrive-frontend-2p1vv6w7m-bhuvi-0d3d.vercel.app
+- **Backend API:** https://campusdrive-1nkz.onrender.com
+- **Health Check:** https://campusdrive-1nkz.onrender.com/health
+
+The frontend is deployed on Vercel, the backend on Render, and the database and file storage are powered by Supabase.
+
 ## Features
 
 - Email/password signup and login with JWT
